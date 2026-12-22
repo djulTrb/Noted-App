@@ -15,6 +15,8 @@ Noted is a comprehensive, privacy-first web application designed to help you cap
 
 ---
 
+![Noted landing page](docs/hero.jpg)
+
 ## Core Capabilities
 
 ### Encrypted Thoughts
